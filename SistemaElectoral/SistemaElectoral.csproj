@@ -56,6 +56,9 @@
     <Compile Include="Views\Controls\UcDashboard.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="Views\Forms\FrmCandidatos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="Views\Forms\FrmEstadisticas.cs">
       <SubType>UserControl</SubType>
     </Compile>
